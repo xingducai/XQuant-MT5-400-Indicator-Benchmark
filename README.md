@@ -20,13 +20,15 @@ Full methodology, closed-bar Oracle reconciliation matrices, and market regime a
 3. **Part 3 — Session, Killzone & Pivot Rigidity:**  
    [Zero-Slope Killzone, CPR & Gann Rigidity Audit Across 21 MT5 Engines](https://www.mql5.com/en/blogs/post/783871)
 4. **Part 4 — Digital Signal Processing & State-Space Filters:**  
-   *Classical MA vs. Ehlers DSP & Kalman Filters: MT5 Pareto Benchmark* (Available on our MQL5 Blog series)
+   [Classical MA vs. Ehlers DSP & Kalman Filters: MT5 Pareto Benchmark](https://www.mql5.com/en/blogs/post/783872)
+
 
 ---
 
 ## 2. Executive Benchmark Summary (`XAUUSD H1`, 800 Bars)
 
-Raw output log archived in [`benchmarks/ta_hub_bench_20261209_223506_XAUUSD_PERIOD_H1.txt`](benchmarks/ta_hub_bench_20261209_223506_XAUUSD_PERIOD_H1.txt).
+Raw output log archived in [Release `v1.0.0` (`ta_hub_bench_20261209_223506_XAUUSD_PERIOD_H1.txt`)](https://github.com/xingducai/XQuant-MT5-400-Indicator-Benchmark/releases/tag/v1.0.0).
+
 
 | Verification Suite | Scope | Pass Rate | Key Quantitative Metric |
 | :--- | :--- | :---: | :--- |
