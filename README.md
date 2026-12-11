@@ -22,6 +22,13 @@ Full methodology, closed-bar Oracle reconciliation matrices, and market regime a
 4. **Part 4 — Digital Signal Processing & State-Space Filters:**  
    [Classical MA vs. Ehlers DSP & Kalman Filters: MT5 Pareto Benchmark](https://www.mql5.com/en/blogs/post/783872)
 
+### Practical 1+1 Orthogonal Setups & Live Audits
+
+Applied zero-repaint main + sub-window combinations built directly from the free 400-module library:
+
+1. **Kalman Filter (`KLMN`) + `Advanced Vol Osc` (XAUUSD H1):**  
+   [Free Non-Repainting Kalman Filter + Vol Osc Setup for MT5 (0.36 µs Audit)](https://www.mql5.com/en/blogs/post/784161)
+
 
 ---
 
